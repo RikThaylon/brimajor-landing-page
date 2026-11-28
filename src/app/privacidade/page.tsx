@@ -27,7 +27,7 @@ const secoes = [
   },
   {
     titulo: "Dados técnicos de acesso",
-    texto: "A hospedagem (Render) registra dados técnicos das visitas, como endereço IP, data, hora e páginas acessadas, para segurança e funcionamento do site. Esses registros são guardados por seis meses, como exige o art. 15 do Marco Civil da Internet (Lei 12.965/2014).",
+    texto: "A hospedagem (Render) registra dados técnicos das visitas, como endereço IP, data, hora e páginas acessadas, para segurança e funcionamento do site e em cumprimento ao art. 15 do Marco Civil da Internet (Lei 12.965/2014). Esses registros ficam com a hospedagem pelo prazo que ela define.",
   },
   {
     titulo: "Preferências no navegador",
