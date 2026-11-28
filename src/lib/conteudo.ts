@@ -120,7 +120,7 @@ export const estoqueModulos = [
 ] as const;
 
 export const formatosTreinamento = [
-  { titulo: "Turmas abertas", texto: "Presencial em Manaus ou online ao vivo, com prática do começo ao fim e material próprio.", icone: "Users" },
+  { titulo: "Formação na Academy", texto: "Cinco módulos online com apostila, apresentação e três meses de mentoria com encontros coletivos. Você estuda no seu ritmo.", icone: "GraduationCap" },
   { titulo: "In-company", texto: "Treinamento sob medida para a sua equipe, com exemplos do seu negócio e da sua operação.", icone: "Building2" },
   { titulo: "Mentorias e workshops", texto: "Encontros curtos e intensivos para destravar um projeto de IA ou montar a primeira prova de conceito.", icone: "Sparkles" },
 ] as const;

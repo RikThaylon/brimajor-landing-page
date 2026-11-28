@@ -8,6 +8,7 @@ Site institucional da **Brimajor Sistemas Embarcados & IA** (Manaus/AM), com mod
 | `/cursos` | Mapa de cinco módulos em linhas de metrô (lido da Neon), painel, filtros e acesso à Brimajor Academy |
 | `/squad` | Serviço de montagem de squads de agentes de IA sob medida para outras equipes |
 | `/estoque`, `/estoque/dossie-tecnico`, `/iniciacoes` | Conteúdo do site anterior, no visual novo (links antigos continuam valendo) |
+| `/privacidade` | Como o site trata dados de visitantes; termos e reembolso dos cursos ficam na Academy |
 
 **Stack:** Next.js 16 · React 19 · Tailwind CSS 4 · GSAP (ScrollTrigger + SplitText) · three.js · Postgres na Neon (`@neondatabase/serverless`).
 
@@ -61,6 +62,16 @@ values ('ia-para-vendas', 'dev', 'IA para Vendas', 'Aplicação supervisionada d
 
 -- tirar do site
 update cursos set status = 'encerrado' where id = 'uso-seguro-ia';
+```
+
+Os cinco módulos são vendidos na Academy como material online com mentoria. Para alinhar um banco que ainda tenha o
+formato antigo (presencial e "online ao vivo"), rode uma vez no SQL Editor:
+
+```sql
+update cursos set modalidades = '{online,in_company}', atualizado_em = now()
+where id in ('ia-na-pratica-empresas','uso-seguro-ia','engenharia-contexto','ia-processos-empresa','agentes-supervisionados');
+update cursos set resumo = 'Organize instruções, fontes, critérios e casos de teste para obter respostas mais consistentes e verificáveis.',
+  atualizado_em = now() where id = 'engenharia-contexto';
 ```
 
 - `nivel`: `iniciante`, `intermediario` ou `avancado` · `status`: `em_breve`, `inscricoes_abertas` (exibido como "Disponível") ou `encerrado` (some do site) · `modalidades`: `presencial`, `online`, `in_company`.
