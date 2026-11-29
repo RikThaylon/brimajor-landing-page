@@ -36,7 +36,7 @@ A squad abre o recorte, registra os documentos existentes e mostra um código. L
 
 ## O que mais depende de você
 
-1. **Cursos reais** — troque os 14 cursos de exemplo pelo SQL Editor da Neon (README do site).
+1. **Cursos reais** — feito: o mapa tem os cinco módulos da Academy. Para alinhar o banco de produção ao formato atual (online + in-company), rode o SQL do README.
 2. **Fotos** — `public/fotos/equipe.jpg`, `bancada.jpg`, `prototipos.jpg`, `aulas.jpg`.
 3. **Render** — serviço `brimajor`, raiz do repositório e `DATABASE_URL` com o usuário `site_leitura`.
-4. **Pagamento** — hoje é combinado pelo WhatsApp; quando escolher um meio (Pix, Mercado Pago, Stripe), vira um novo recorte.
+4. **Pagamento** — a compra acontece na Brimajor Academy, com checkout hospedado do Mercado Pago, termos, privacidade e política de reembolso próprios. O site institucional só leva até a Academy.

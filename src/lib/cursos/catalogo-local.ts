@@ -15,27 +15,27 @@ const base: Base[] = [
   {
     id: "ia-na-pratica-empresas", trilhaId: "fundamentos", titulo: "IA na Prática para Empresas",
     resumo: "Entenda o que a IA faz, reconheça boas oportunidades e aplique-a em tarefas reais sem precisar programar.",
-    nivel: "iniciante", cargaHoraria: 3, modalidades: ["presencial", "online", "in_company"],
+    nivel: "iniciante", cargaHoraria: 3, modalidades: ["online", "in_company"],
     topicos: ["Como a IA funciona na prática", "Tarefas em que ela ajuda ou atrapalha", "Primeiros usos no trabalho", "Plano de aplicação para 30 dias"], ordem: 1,
   },
   {
     id: "uso-seguro-ia", trilhaId: "fundamentos", titulo: "Uso Seguro e Responsável de IA",
     resumo: "Use ferramentas de IA sem expor dados sensíveis e com uma rotina simples de verificação das respostas.",
-    nivel: "iniciante", cargaHoraria: 3, modalidades: ["presencial", "online", "in_company"],
+    nivel: "iniciante", cargaHoraria: 3, modalidades: ["online", "in_company"],
     topicos: ["Dados que podem ou não ser enviados", "Erros e alucinações", "Revisão humana", "Política básica de uso na empresa"], ordem: 2,
   },
 
   {
     id: "engenharia-contexto", trilhaId: "negocios", titulo: "Engenharia de Contexto",
-    resumo: "Aprenda a fornecer objetivo, cenário, referências, regras e formato para obter respostas mais úteis e verificáveis.",
-    nivel: "iniciante", cargaHoraria: 4, modalidades: ["presencial", "online", "in_company"],
+    resumo: "Organize instruções, fontes, critérios e casos de teste para obter respostas mais consistentes e verificáveis.",
+    nivel: "iniciante", cargaHoraria: 4, modalidades: ["online", "in_company"],
     topicos: ["Objetivo e público", "Referências e dados confiáveis", "Restrições e critérios", "Formato e checklist de qualidade"], ordem: 1,
   },
 
   {
     id: "ia-processos-empresa", trilhaId: "dev", titulo: "IA nos Processos e Copilotos",
     resumo: "Desenhe o apoio da IA dentro do trabalho real, com exceções, evidências e uma pessoa responsável pela decisão.",
-    nivel: "intermediario", cargaHoraria: 5, modalidades: ["presencial", "online", "in_company"],
+    nivel: "intermediario", cargaHoraria: 5, modalidades: ["online", "in_company"],
     topicos: ["Mapa do processo atual", "Pontos de decisão humana", "Copilotos por etapa", "Exceções, evidências e métricas"], ordem: 1,
   },
 

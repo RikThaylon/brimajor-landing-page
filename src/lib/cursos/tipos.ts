@@ -44,7 +44,7 @@ export const ROTULO_NIVEL: Record<Nivel, string> = {
 
 export const ROTULO_MODALIDADE: Record<Modalidade, string> = {
   presencial: "Presencial em Manaus",
-  online: "Online ao vivo",
+  online: "Online",
   in_company: "In-company",
 };
 

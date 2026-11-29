@@ -2,6 +2,7 @@ import Image from "next/image";
 import { ArrowUpRight, GraduationCap, MapPin } from "lucide-react";
 import { IconeInstagram, IconeWhatsApp } from "@/components/ui/icone";
 import { empresa, navegacao } from "@/lib/conteudo";
+import { ACADEMY_URL } from "@/lib/cursos/academy";
 import { linkWhatsApp, WHATSAPP_EXIBICAO } from "@/lib/whatsapp";
 import Link from "next/link";
 
@@ -60,6 +61,11 @@ export function Rodape() {
 
       <div className="container-site flex flex-col gap-2 border-t border-linha py-6 text-xs text-apagado sm:flex-row sm:items-center sm:justify-between">
         <p>© {new Date().getFullYear()} {empresa.razao} · CNPJ {empresa.cnpj}</p>
+        <nav aria-label="Documentos" className="flex flex-wrap gap-x-5 gap-y-2">
+          <Link href="/privacidade" className="hover:text-white">Privacidade</Link>
+          <a href={new URL("termos", ACADEMY_URL).href} className="hover:text-white">Termos dos cursos</a>
+          <a href={new URL("reembolso", ACADEMY_URL).href} className="hover:text-white">Reembolso dos cursos</a>
+        </nav>
       </div>
 
       <p aria-hidden="true" className="pointer-events-none select-none px-2 pb-2 text-center font-sans text-[22vw] font-extrabold italic leading-[0.75] tracking-tighter text-transparent [-webkit-text-stroke:1px_rgba(51,170,255,0.18)]">
