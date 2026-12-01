@@ -24,6 +24,7 @@ export function Hero() {
         progresso={progresso}
         rotulo="Modelo 3D de uma placa de circuito da Brimajor com microcontrolador, trilhas de cobre e pulsos de dados"
         imagemEstatica="/modelos/placa-chip.webp"
+        prioridade
         className="absolute inset-0"
       />
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(2,5,12,0.35)_0%,transparent_18%,rgba(2,5,12,0.55)_42%,rgba(2,5,12,0.92)_60%,#02050c_100%)] lg:bg-[linear-gradient(90deg,rgba(2,5,12,0.92)_0%,rgba(2,5,12,0.55)_45%,transparent_70%)]" />
