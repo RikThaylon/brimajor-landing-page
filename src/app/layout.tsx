@@ -1,11 +1,14 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, JetBrains_Mono, Space_Grotesk } from "next/font/google";
+import { Analytics } from "@/components/analytics";
 import { Abertura } from "@/components/layout/abertura";
 import { Cortina } from "@/components/layout/cortina";
 import { Navegacao } from "@/components/layout/navegacao";
 import { Pronto } from "@/components/layout/pronto";
 import { Rodape } from "@/components/layout/rodape";
+import { analyticsIds } from "@/lib/analytics/ids";
 import { empresa } from "@/lib/conteudo";
+import { ACADEMY_URL } from "@/lib/cursos/academy";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"], style: ["normal", "italic"], variable: "--fonte-inter", display: "swap" });
@@ -34,6 +37,7 @@ export const viewport: Viewport = { themeColor: "#02050c", colorScheme: "dark" }
 const scriptInicial = `(function(){try{var d=document.documentElement;var r=window.matchMedia('(prefers-reduced-motion: reduce)').matches;d.dataset.movimento=r?'reduzido':'ok';var v=null;try{v=sessionStorage.getItem('brimajor-abertura')}catch(e){}if(!r&&!v&&!location.hash&&!/[?&]sem-abertura/.test(location.search)){d.dataset.abertura='mostrar'}setTimeout(function(){if(!window.__brimajorPronto){d.dataset.movimento='falhou';d.dataset.abertura=''}},6000)}catch(e){}})();`;
 
 export default function LayoutRaiz({ children }: { children: React.ReactNode }) {
+  const medicao = analyticsIds();
   return (
     <html lang="pt-BR" suppressHydrationWarning className={`${inter.variable} ${grotesk.variable} ${mono.variable}`}>
       <head>
@@ -51,6 +55,11 @@ export default function LayoutRaiz({ children }: { children: React.ReactNode }) 
         <Rodape />
         <Cortina />
         <Pronto />
+        <Analytics
+          ga={medicao.ga}
+          pixel={medicao.pixel}
+          linkerDomains={[new URL(empresa.url).hostname, new URL(ACADEMY_URL).hostname]}
+        />
       </body>
     </html>
   );

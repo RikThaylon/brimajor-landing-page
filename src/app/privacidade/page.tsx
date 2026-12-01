@@ -19,7 +19,11 @@ export const metadata: Metadata = {
 const secoes = [
   {
     titulo: "O que este site não faz",
-    texto: "Não há cadastro, login nem formulário que envie dados ao nosso servidor. O site não usa cookies de publicidade nem ferramentas de análise de navegação.",
+    texto: "Não há cadastro, login nem formulário que envie dados ao nosso servidor.",
+  },
+  {
+    titulo: "Cookies de medição, somente se você aceitar",
+    texto: "Com a sua permissão no aviso de cookies, o Google Analytics e o pixel da Meta (Facebook e Instagram) registram as páginas visitadas, a origem da visita (por exemplo, um anúncio), o tipo de aparelho e navegador, a localização aproximada e cliques para o WhatsApp. Usamos isso para entender o uso do site e medir nossos anúncios, com base no seu consentimento (art. 7º, I, da LGPD). Google e Meta têm políticas de privacidade próprias e tratam esses dados também fora do Brasil. Você pode mudar a escolha a qualquer momento em “Preferências de cookies”, no rodapé; ao recusar, a medição para e os cookies dessas ferramentas são apagados do seu navegador.",
   },
   {
     titulo: "Formulário de contato e WhatsApp",
@@ -50,7 +54,7 @@ export default function PaginaPrivacidade() {
         <p className="mt-6 text-lg leading-relaxed text-suave">
           O site institucional da Brimajor é mantido pela {empresa.razao}, CNPJ {empresa.cnpj}, com sede em {empresa.cidade}.
         </p>
-        <p className="mt-2 font-mono text-xs text-apagado">Atualizado em 28 de novembro de 2026</p>
+        <p className="mt-2 font-mono text-xs text-apagado">Atualizado em 1º de dezembro de 2026</p>
 
         <div className="mt-12 space-y-10">
           {secoes.map((secao) => (

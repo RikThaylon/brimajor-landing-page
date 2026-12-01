@@ -2,11 +2,14 @@ import Image from "next/image";
 import { ArrowUpRight, GraduationCap, MapPin } from "lucide-react";
 import { IconeInstagram, IconeWhatsApp } from "@/components/ui/icone";
 import { empresa, navegacao } from "@/lib/conteudo";
+import { ConsentPreferencesLink } from "@/components/analytics";
+import { analyticsIds } from "@/lib/analytics/ids";
 import { ACADEMY_URL } from "@/lib/cursos/academy";
 import { linkWhatsApp, WHATSAPP_EXIBICAO } from "@/lib/whatsapp";
 import Link from "next/link";
 
 export function Rodape() {
+  const medicao = analyticsIds();
   return (
     <footer className="relative mt-24 overflow-clip border-t border-linha">
       <div className="container-site grid gap-12 py-16 md:grid-cols-[1.4fr_1fr_1fr] md:py-20">
@@ -65,6 +68,7 @@ export function Rodape() {
           <Link href="/privacidade" className="hover:text-white">Privacidade</Link>
           <a href={new URL("termos", ACADEMY_URL).href} className="hover:text-white">Termos dos cursos</a>
           <a href={new URL("reembolso", ACADEMY_URL).href} className="hover:text-white">Reembolso dos cursos</a>
+          {(medicao.ga || medicao.pixel) && <ConsentPreferencesLink />}
         </nav>
       </div>
 
