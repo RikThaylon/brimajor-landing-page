@@ -48,24 +48,24 @@ export default function PaginaPrivacidade() {
     <section aria-labelledby="titulo-privacidade" className="pb-24 pt-32 md:pb-32 md:pt-40">
       <div className="container-site max-w-3xl">
         <p className="rotulo-secao"><span className="pad" />Documentos</p>
-        <h1 id="titulo-privacidade" className="mt-6 font-display text-[clamp(2.4rem,6vw,4.4rem)] font-semibold leading-[1] tracking-tight">
+        <h1 id="titulo-privacidade" className="mt-6 font-display text-4xl font-semibold tracking-tight">
           Privacidade
         </h1>
         <p className="mt-6 text-lg leading-relaxed text-suave">
           O site institucional da Brimajor é mantido pela {empresa.razao}, CNPJ {empresa.cnpj}, com sede em {empresa.cidade}.
         </p>
-        <p className="mt-2 font-mono text-xs text-apagado">Atualizado em 1º de dezembro de 2026</p>
+        <p className="mt-2 font-mono text-sm text-apagado">Atualizado em 1º de dezembro de 2026</p>
 
         <div className="mt-12 space-y-10">
           {secoes.map((secao) => (
             <div key={secao.titulo}>
               <h2 className="font-display text-xl font-semibold">{secao.titulo}</h2>
-              <p className="mt-3 leading-relaxed text-suave">{secao.texto}</p>
+              <p className="mt-3 max-w-leitura leading-relaxed text-suave">{secao.texto}</p>
             </div>
           ))}
           <div>
             <h2 className="font-display text-xl font-semibold">Compra de cursos</h2>
-            <p className="mt-3 leading-relaxed text-suave">
+            <p className="mt-3 max-w-leitura leading-relaxed text-suave">
               A matrícula, o pagamento e o acesso aos módulos acontecem na Brimajor Academy, que tem{" "}
               <a href={new URL("privacidade", ACADEMY_URL).href} className="text-neon underline underline-offset-4 hover:text-white">política de privacidade</a>,{" "}
               <a href={new URL("termos", ACADEMY_URL).href} className="text-neon underline underline-offset-4 hover:text-white">termos de uso</a> e{" "}
@@ -74,7 +74,7 @@ export default function PaginaPrivacidade() {
           </div>
           <div>
             <h2 className="font-display text-xl font-semibold">Contato</h2>
-            <p className="mt-3 leading-relaxed text-suave">
+            <p className="mt-3 max-w-leitura leading-relaxed text-suave">
               WhatsApp{" "}
               <a href={linkWhatsApp("Olá, Brimajor! Tenho uma dúvida sobre privacidade.")} target="_blank" rel="noopener noreferrer" className="text-whatsapp underline underline-offset-4">
                 {WHATSAPP_EXIBICAO}

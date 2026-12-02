@@ -23,7 +23,7 @@ export default function DossieTecnico() {
           <p className="mt-5 leading-relaxed text-suave">
             As especificações de arquitetura, algoritmos e parâmetros de segurança do Kanban Estoque são compartilhadas individualmente, depois de um breve alinhamento.
           </p>
-          <p className="mt-4 font-mono text-xs uppercase tracking-[0.15em] text-apagado">Alinhamento → Acordo de sigilo (se aplicável) → Envio do material</p>
+          <p className="mt-4 font-mono text-sm uppercase tracking-[0.12em] text-apagado">Alinhamento → Acordo de sigilo (se aplicável) → Envio do material</p>
           <a href={linkWhatsApp("Olá, Brimajor! Tenho interesse no dossiê técnico do Kanban Estoque.")} target="_blank" rel="noopener noreferrer" className="mt-10 inline-flex items-center gap-2 rounded-full bg-whatsapp px-6 py-3.5 font-semibold text-black">
             <IconeWhatsApp className="h-5 w-5" /> Solicitar pelo WhatsApp
           </a>

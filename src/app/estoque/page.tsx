@@ -38,7 +38,7 @@ function HeroEstoque() {
       <div className="container-site grid items-center gap-14 lg:grid-cols-2">
         <div>
           <p className="rotulo-secao"><span className="pad" />Produto · fase final de desenvolvimento</p>
-          <TituloRevelado como="h1" id="titulo-estoque" imediato className="mt-6 font-display text-[clamp(2.4rem,5.6vw,4.8rem)] font-semibold leading-[0.98] tracking-[-0.03em]">
+          <TituloRevelado como="h1" id="titulo-estoque" imediato className="mt-6 font-display text-display font-semibold tracking-tight">
             Gestão industrial baseada em <span className="text-neon">realidade</span>.
           </TituloRevelado>
           <Revelar efeito="desfoque" atraso={0.3} className="mt-6 max-w-xl text-lg leading-relaxed text-suave">
@@ -66,7 +66,7 @@ function SecaoModulos() {
     <section aria-labelledby="titulo-modulos" className="py-20 md:py-28">
       <div className="container-site">
         <p className="rotulo-secao"><span className="pad" />Módulos</p>
-        <TituloRevelado id="titulo-modulos" className="mt-6 max-w-3xl font-display text-[clamp(2rem,4.4vw,3.4rem)] font-semibold leading-[1.02] tracking-tight">
+        <TituloRevelado id="titulo-modulos" className="mt-6 max-w-3xl font-display text-4xl font-semibold tracking-tight">
           Fundação industrial resiliente, módulo a módulo.
         </TituloRevelado>
         <Revelar emSequencia className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -97,7 +97,7 @@ function SecaoJornada() {
     <section aria-labelledby="titulo-jornada" className="py-20 md:py-28">
       <div className="container-site">
         <p className="rotulo-secao"><span className="pad" />Jornada de implantação</p>
-        <TituloRevelado id="titulo-jornada" className="mt-6 font-display text-[clamp(2rem,4.4vw,3.4rem)] font-semibold leading-[1.02] tracking-tight">
+        <TituloRevelado id="titulo-jornada" className="mt-6 font-display text-4xl font-semibold tracking-tight">
           Sem parar a linha.
         </TituloRevelado>
         <Revelar como="ol" emSequencia className="mt-12 grid gap-5 md:grid-cols-3">
@@ -123,7 +123,7 @@ function SecaoContatoEstoque() {
       <div className="container-site grid gap-12 lg:grid-cols-2">
         <div>
           <p className="rotulo-secao"><span className="pad" />Fale com a engenharia</p>
-          <TituloRevelado id="titulo-contato-estoque" className="mt-6 font-display text-[clamp(2rem,4.4vw,3.4rem)] font-semibold leading-[1.02] tracking-tight">
+          <TituloRevelado id="titulo-contato-estoque" className="mt-6 font-display text-4xl font-semibold tracking-tight">
             Veja o Kanban rodando na sua realidade.
           </TituloRevelado>
           <p className="mt-6 max-w-md leading-relaxed text-suave">Agende uma demonstração em ambiente real e valide as regras de negócio da sua operação.</p>

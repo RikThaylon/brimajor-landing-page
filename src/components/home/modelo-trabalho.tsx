@@ -40,7 +40,7 @@ export function ModeloTrabalho({ foto }: { foto: ReactNode }) {
       <div ref={trilho} className="container-site flex flex-col gap-10 lg:w-max lg:max-w-none lg:flex-row lg:items-center lg:gap-0 lg:pr-[10vw]">
         <div className="lg:w-[38vw] lg:shrink-0 lg:pr-16">
           <h2 className="rotulo-secao"><span className="pad" />04 — Modelo de trabalho seguro</h2>
-          <p id="titulo-modelo" className="mt-6 font-display text-[clamp(2rem,4.4vw,3.6rem)] font-semibold leading-[1.02] tracking-tight">
+          <p id="titulo-modelo" className="mt-6 font-display text-4xl font-semibold tracking-tight">
             Quatro etapas para reduzir risco antes do investimento.
           </p>
           <div className="mt-10 aspect-[16/10] w-full">{foto}</div>
@@ -52,7 +52,7 @@ export function ModeloTrabalho({ foto }: { foto: ReactNode }) {
               <div data-anima className="relative z-10 flex h-[6.5rem] w-[6.5rem] items-center justify-center rounded-full border border-neon/50 bg-fundo font-display text-3xl font-semibold text-neon shadow-[0_0_40px_-10px_rgba(51,170,255,0.9)]">
                 {etapa.passo}
               </div>
-              <h3 data-anima className="mt-8 font-display text-2xl font-semibold tracking-tight lg:text-3xl">{etapa.titulo}</h3>
+              <h3 data-anima className="mt-8 font-display text-2xl font-semibold tracking-tight">{etapa.titulo}</h3>
               <p data-anima className="mt-4 max-w-sm leading-relaxed text-suave">{etapa.descricao}</p>
             </li>
           ))}

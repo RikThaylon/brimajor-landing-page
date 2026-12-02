@@ -44,7 +44,7 @@ function HeroCursos({ catalogo }: { catalogo: Catalogo }) {
       <div className="container-site grid items-center gap-10 lg:grid-cols-[1.2fr_1fr]">
         <div>
           <p className="rotulo-secao"><span className="pad" />Cursos e treinamentos · Brimajor</p>
-          <TituloRevelado como="h1" id="titulo-cursos" imediato className="mt-6 font-display text-[clamp(2.6rem,6.4vw,5.6rem)] font-semibold leading-[0.96] tracking-[-0.03em]">
+          <TituloRevelado como="h1" id="titulo-cursos" imediato className="mt-6 font-display text-display font-semibold tracking-tight">
             Mapa de cursos e treinamentos de <span className="text-neon">IA.</span>
           </TituloRevelado>
           <Revelar efeito="desfoque" atraso={0.4} className="mt-7 max-w-xl text-lg leading-relaxed text-suave">
@@ -84,7 +84,7 @@ function SecaoMapa({ catalogo }: { catalogo: Catalogo }) {
       <div className="container-site">
         <div className="mb-10 flex items-start gap-3 rounded-2xl border border-neon/25 bg-neon/5 p-5 leading-relaxed text-suave">
           <Info className="mt-0.5 h-5 w-5 flex-none text-neon" aria-hidden="true" />
-          <p>
+          <p className="max-w-leitura">
             <strong className="font-semibold text-texto">Explore os cinco módulos no mapa.</strong> Cada matrícula inclui apostila em PDF, apresentação em PPTX e três meses de mentoria. Selecione um módulo para ver seu conteúdo, valor e condições de matrícula na Academy.
           </p>
         </div>
@@ -104,7 +104,7 @@ function SecaoFormatos() {
         </Revelar>
         <div>
           <p className="rotulo-secao"><span className="pad" />Formatos</p>
-          <TituloRevelado id="titulo-formatos" className="mt-6 font-display text-[clamp(2rem,4.4vw,3.4rem)] font-semibold leading-[1.02] tracking-tight">
+          <TituloRevelado id="titulo-formatos" className="mt-6 font-display text-4xl font-semibold tracking-tight">
             Do jeito que a sua rotina pede.
           </TituloRevelado>
           <Revelar emSequencia className="mt-10 grid gap-4">
@@ -115,7 +115,7 @@ function SecaoFormatos() {
                 </span>
                 <div>
                   <h3 className="font-display text-xl font-semibold">{f.titulo}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-suave">{f.texto}</p>
+                  <p className="mt-2 max-w-leitura text-base leading-relaxed text-suave">{f.texto}</p>
                 </div>
               </div>
             ))}
@@ -131,7 +131,7 @@ function SecaoInscricao() {
     <section aria-labelledby="titulo-inscricao" className="py-20 md:py-28">
       <div className="container-site">
         <p className="rotulo-secao"><span className="pad" />Como se inscrever</p>
-        <TituloRevelado id="titulo-inscricao" className="mt-6 max-w-3xl font-display text-[clamp(2rem,4.4vw,3.4rem)] font-semibold leading-[1.02] tracking-tight">
+        <TituloRevelado id="titulo-inscricao" className="mt-6 max-w-3xl font-display text-4xl font-semibold tracking-tight">
           Da escolha do módulo ao primeiro acesso.
         </TituloRevelado>
         <Revelar como="ol" emSequencia className="mt-12 grid gap-5 md:grid-cols-3">
@@ -139,7 +139,7 @@ function SecaoInscricao() {
             <li data-item key={p.n} className="cartao p-7">
               <span className="font-display text-5xl font-semibold text-neon">{p.n}</span>
               <h3 className="mt-6 font-display text-xl font-semibold">{p.titulo}</h3>
-              <p className="mt-3 text-sm leading-relaxed text-suave">{p.texto}</p>
+              <p className="mt-3 text-base leading-relaxed text-suave">{p.texto}</p>
             </li>
           ))}
         </Revelar>

@@ -68,7 +68,7 @@ export function FormularioContato({ assuntoInicial = ASSUNTOS_CONTATO[0] }: { as
         <IconeWhatsApp className="h-5 w-5" />
         Conversar no WhatsApp
       </button>
-      <p className="text-center text-xs text-apagado">O site não guarda seus dados: a mensagem vai direto para o nosso WhatsApp.</p>
+      <p className="text-center text-sm text-apagado">O site não guarda seus dados: a mensagem vai direto para o nosso WhatsApp.</p>
       {link && (
         <p role="status" className="rounded-xl border border-whatsapp/30 bg-whatsapp/10 p-4 text-sm text-texto">
           Abrimos o WhatsApp numa nova aba. Se não abriu, <a href={link} target="_blank" rel="noopener noreferrer" className="font-semibold text-whatsapp underline">toque aqui</a>.

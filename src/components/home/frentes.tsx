@@ -35,7 +35,7 @@ export function Frentes() {
     <section ref={ref} aria-labelledby="titulo-frentes" className="py-28 md:py-36">
       <div className="container-site">
         <h2 className="rotulo-secao"><span className="pad" />02 — Frentes de engenharia</h2>
-        <TituloRevelado id="titulo-frentes" className="mt-6 max-w-4xl font-display text-[clamp(2rem,4.6vw,3.8rem)] font-semibold leading-[1.02] tracking-tight">
+        <TituloRevelado id="titulo-frentes" className="mt-6 max-w-4xl font-display text-4xl font-semibold tracking-tight">
           Hardware, software e IA na mesma bancada.
         </TituloRevelado>
         <div className="mt-16 space-y-8">
@@ -47,8 +47,8 @@ export function Frentes() {
               style={{ top: `calc(6.5rem + ${i * 1.25}rem)` }}
             >
               <div>
-                <span className="font-mono text-xs uppercase tracking-[0.2em] text-neon">{f.codigo} · Frente 0{i + 1}</span>
-                <h3 className="mt-5 font-display text-3xl font-semibold tracking-tight md:text-5xl">{f.titulo}</h3>
+                <span className="font-mono text-xs uppercase tracking-[0.12em] text-neon">{f.codigo} · Frente 0{i + 1}</span>
+                <h3 className="mt-5 font-display text-3xl font-semibold tracking-tight">{f.titulo}</h3>
                 <p className="mt-5 max-w-xl leading-relaxed text-suave md:text-lg">{f.descricao}</p>
                 <ul className="mt-8 flex flex-wrap gap-2">
                   {f.itens.map((item) => (

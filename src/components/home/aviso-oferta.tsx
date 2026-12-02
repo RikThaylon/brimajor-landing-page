@@ -19,12 +19,12 @@ export function AvisoOferta() {
   return (
     <a
       href={`${ACADEMY_URL}#formacao`}
-      className="mb-6 inline-flex max-w-full items-center gap-2 rounded-full border border-neon/40 bg-fundo/60 py-1.5 pl-1.5 pr-4 text-xs font-semibold text-texto backdrop-blur transition-colors hover:border-neon sm:text-sm"
+      className="mb-6 inline-flex [@media(max-height:719px)]:hidden max-w-full items-center gap-2 rounded-3xl border border-neon/40 bg-fundo/60 py-1.5 pl-1.5 pr-4 text-sm font-semibold text-texto backdrop-blur transition-colors hover:border-neon"
     >
-      <span className="shrink-0 whitespace-nowrap rounded-full bg-neon px-2 py-0.5 text-[0.7rem] font-bold uppercase tracking-wide text-black">
+      <span className="shrink-0 whitespace-nowrap rounded-full bg-neon px-2 py-0.5 text-xs font-bold uppercase tracking-wide text-black">
         {OFERTA_ACADEMY.desconto}% off
       </span>
-      <span className="truncate">
+      <span className="min-w-0">
         <span className="hidden sm:inline">{OFERTA_ACADEMY.rotulo} na </span>
         <span className="sm:hidden">Oferta na </span>
         Academy até {OFERTA_ACADEMY.ultimoDia}

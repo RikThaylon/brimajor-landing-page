@@ -22,11 +22,11 @@ export function Manifesto({ totalCursos }: { totalCursos: number }) {
       <div className="container-site grid items-center gap-14 lg:grid-cols-[1.3fr_1fr] lg:gap-20">
         <div>
           <h2 id="titulo-manifesto" className="rotulo-secao"><span className="pad" />01 — Quem somos</h2>
-          <TextoAceso texto={manifesto} className="mt-8 font-display text-[clamp(1.55rem,3.3vw,2.85rem)] font-medium leading-[1.2] tracking-tight" />
+          <TextoAceso texto={manifesto} className="mt-8 font-display text-3xl font-medium leading-[1.3] tracking-tight" />
           <dl className="mt-14 grid grid-cols-2 gap-4 border-t border-linha pt-8 sm:gap-8">
             {numeros.map((n) => (
               <div key={n.rotulo} className="flex flex-col-reverse gap-2">
-                <dt className="text-xs leading-snug text-apagado sm:text-sm">{n.rotulo}</dt>
+                <dt className="text-sm leading-snug text-apagado">{n.rotulo}</dt>
                 <dd className="font-display text-4xl font-semibold text-white sm:text-6xl">
                   <Contador valor={n.valor} />
                 </dd>
@@ -58,14 +58,14 @@ export function Solucoes() {
     <section aria-labelledby="titulo-solucoes" className="py-28 md:py-36">
       <div className="container-site">
         <h2 className="rotulo-secao"><span className="pad" />03 — Produtos e serviços</h2>
-        <TituloRevelado id="titulo-solucoes" className="mt-6 max-w-3xl font-display text-[clamp(2rem,4.6vw,3.8rem)] font-semibold leading-[1.02] tracking-tight">
+        <TituloRevelado id="titulo-solucoes" className="mt-6 max-w-3xl font-display text-4xl font-semibold tracking-tight">
           Tecnologia para sua operação e para apresentar suas ideias.
         </TituloRevelado>
         <Revelar emSequencia className="mt-14 grid gap-6 lg:grid-cols-2">
           <CartaoHolofote className="p-8 md:p-10" >
             <div data-item className="relative flex h-full flex-col">
-              <span className="w-fit rounded-full border border-neon/40 bg-neon/10 px-3 py-1 font-mono text-[0.7rem] uppercase tracking-[0.15em] text-neon">Fase final de desenvolvimento</span>
-              <h3 className="mt-6 font-display text-3xl font-semibold tracking-tight md:text-4xl">Kanban Estoque</h3>
+              <span className="w-fit rounded-full border border-neon/40 bg-neon/10 px-3 py-1 font-mono text-xs uppercase tracking-[0.12em] text-neon">Fase final de desenvolvimento</span>
+              <h3 className="mt-6 font-display text-3xl font-semibold tracking-tight">Kanban Estoque</h3>
               <p className="mt-4 max-w-md leading-relaxed text-suave">
                 Gestão industrial de suprimentos baseada em realidade: faixas Kanban dinâmicas, alçadas antifraude, retenção para auditoria e log imutável de cada movimentação.
               </p>
@@ -81,8 +81,8 @@ export function Solucoes() {
           </CartaoHolofote>
           <CartaoHolofote className="p-8 md:p-10">
             <div data-item className="relative flex h-full flex-col">
-              <span className="w-fit rounded-full border border-ciano/40 bg-ciano/10 px-3 py-1 font-mono text-[0.7rem] uppercase tracking-[0.15em] text-ciano">Serviço sob medida</span>
-              <h3 className="mt-6 font-display text-3xl font-semibold tracking-tight md:text-4xl">Squads de agentes de IA</h3>
+              <span className="w-fit rounded-full border border-ciano/40 bg-ciano/10 px-3 py-1 font-mono text-xs uppercase tracking-[0.12em] text-ciano">Serviço sob medida</span>
+              <h3 className="mt-6 font-display text-3xl font-semibold tracking-tight">Squads de agentes de IA</h3>
               <p className="mt-4 max-w-md leading-relaxed text-suave">Montamos squads para outras equipes. Você traz um fluxo de trabalho e desenhamos juntos os papéis dos agentes, as ferramentas e os momentos de revisão humana.</p>
               <Link href="/squad" className="mt-10 inline-flex w-fit items-center gap-2 text-sm font-semibold text-neon hover:text-white">
                 Ver como montamos a sua squad <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -92,8 +92,8 @@ export function Solucoes() {
         </Revelar>
         <article id="visualizacao-imobiliaria" aria-labelledby="titulo-visualizacao-imobiliaria" className="cartao mt-6 grid scroll-mt-28 gap-8 p-5 sm:p-8 lg:grid-cols-[0.85fr_1.25fr] lg:gap-12 lg:p-10">
           <div>
-            <p className="font-mono text-xs uppercase tracking-[0.15em] text-ciano">Visualização imobiliária · Sob orçamento</p>
-            <h3 id="titulo-visualizacao-imobiliaria" className="mt-5 font-display text-3xl font-semibold tracking-tight md:text-4xl">Da planta à apresentação do imóvel em 3D.</h3>
+            <p className="font-mono text-xs uppercase tracking-[0.12em] text-ciano">Visualização imobiliária · Sob orçamento</p>
+            <h3 id="titulo-visualizacao-imobiliaria" className="mt-5 font-display text-3xl font-semibold tracking-tight">Da planta à apresentação do imóvel em 3D.</h3>
             <p className="mt-5 max-w-xl leading-relaxed text-suave">
               Criamos visualizações e vídeos de apresentação a partir da planta do imóvel para ajudar imobiliárias, corretores e construtoras a mostrar ambientes aos seus clientes.
             </p>
@@ -111,15 +111,15 @@ export function Solucoes() {
             <ul className="mt-6 grid gap-5 md:grid-cols-3 md:gap-8">
               <li className="flex gap-4">
                 <FileImage className="mt-1 h-5 w-5 shrink-0 text-ciano" aria-hidden="true" />
-                <div><strong className="font-medium text-texto">Planta e referências</strong><p className="mt-1 text-sm leading-relaxed text-suave">Compartilhe a planta, as medidas disponíveis e o estilo desejado.</p></div>
+                <div><strong className="font-medium text-texto">Planta e referências</strong><p className="mt-1 text-base leading-relaxed text-suave">Compartilhe a planta, as medidas disponíveis e o estilo desejado.</p></div>
               </li>
               <li className="flex gap-4">
                 <Box className="mt-1 h-5 w-5 shrink-0 text-ciano" aria-hidden="true" />
-                <div><strong className="font-medium text-texto">Ambientes em 3D</strong><p className="mt-1 text-sm leading-relaxed text-suave">Planejamos a visualização dos espaços com materiais e iluminação adequados ao projeto.</p></div>
+                <div><strong className="font-medium text-texto">Ambientes em 3D</strong><p className="mt-1 text-base leading-relaxed text-suave">Planejamos a visualização dos espaços com materiais e iluminação adequados ao projeto.</p></div>
               </li>
               <li className="flex gap-4">
                 <Clapperboard className="mt-1 h-5 w-5 shrink-0 text-ciano" aria-hidden="true" />
-                <div><strong className="font-medium text-texto">Vídeo ou tour</strong><p className="mt-1 text-sm leading-relaxed text-suave">Definimos a apresentação que você poderá compartilhar com seus clientes.</p></div>
+                <div><strong className="font-medium text-texto">Vídeo ou tour</strong><p className="mt-1 text-base leading-relaxed text-suave">Definimos a apresentação que você poderá compartilhar com seus clientes.</p></div>
               </li>
             </ul>
           </div>
@@ -135,7 +135,7 @@ export function Iniciacoes() {
       <div className="container-site grid gap-14 lg:grid-cols-[1fr_1.4fr]">
         <div className="lg:sticky lg:top-28 lg:self-start">
           <h2 className="rotulo-secao"><span className="pad" />05 — Iniciações</h2>
-          <TituloRevelado id="titulo-iniciacoes" className="mt-6 font-display text-[clamp(2rem,4.4vw,3.6rem)] font-semibold leading-[1.02] tracking-tight">
+          <TituloRevelado id="titulo-iniciacoes" className="mt-6 font-display text-4xl font-semibold tracking-tight">
             Conceitos em validação, prontos para o seu cenário.
           </TituloRevelado>
           <p className="mt-6 max-w-md leading-relaxed text-suave">Linhas de pesquisa que adaptamos sob demanda — todas modeladas como MVPs de avaliação técnica.</p>
@@ -149,8 +149,8 @@ export function Iniciacoes() {
               <article data-item className="relative">
                 <span className="font-mono text-xs text-apagado">0{i + 1}</span>
                 <h3 className="mt-4 font-display text-xl font-semibold tracking-tight">{item.titulo}</h3>
-                <p className="mt-4 text-sm leading-relaxed text-suave"><strong className="font-medium text-texto">Desafio.</strong> {item.desafio}</p>
-                <p className="mt-3 text-sm leading-relaxed text-neon/90"><strong className="font-medium text-neon">Valor.</strong> {item.valor}</p>
+                <p className="mt-4 text-base leading-relaxed text-suave"><strong className="font-medium text-texto">Desafio.</strong> {item.desafio}</p>
+                <p className="mt-3 text-base leading-relaxed text-neon/90"><strong className="font-medium text-neon">Valor.</strong> {item.valor}</p>
               </article>
             </CartaoHolofote>
           ))}
@@ -177,7 +177,7 @@ export function ChamadaCursos({ catalogo }: { catalogo: Catalogo }) {
         />
         <div>
           <h2 className="rotulo-secao"><span className="pad" />06 — Cursos e treinamentos</h2>
-          <TituloRevelado id="titulo-chamada-cursos" className="mt-6 font-display text-[clamp(2.2rem,5vw,4.2rem)] font-semibold leading-[1] tracking-tight">
+          <TituloRevelado id="titulo-chamada-cursos" className="mt-6 font-display text-4xl font-semibold tracking-tight">
             IA que entra na rotina da equipe.
           </TituloRevelado>
           <p className="mt-6 max-w-lg leading-relaxed text-suave">

@@ -39,7 +39,7 @@ export function Hero() {
         <div data-hero-texto className="max-w-3xl">
           <AvisoOferta />
           <p className="rotulo-secao mb-6"><span className="pad" />{hero.sobretitulo}</p>
-          <TituloRevelado como="h1" id="titulo-hero" imediato className="font-display text-[clamp(2.6rem,7vw,6.2rem)] font-semibold leading-[0.95] tracking-[-0.035em]">
+          <TituloRevelado como="h1" id="titulo-hero" imediato className="font-display text-display font-semibold tracking-tight">
             {hero.titulo[0]} {hero.titulo[1]} <span className="text-neon">{hero.titulo[2]}</span>
           </TituloRevelado>
           <Revelar efeito="desfoque" atraso={0.5} className="mt-7 max-w-xl text-base leading-relaxed text-suave sm:text-lg">
@@ -68,7 +68,7 @@ export function Hero() {
       </div>
 
       <div data-hero-pista className="absolute inset-x-0 bottom-6 z-10">
-        <div className="container-site flex items-end justify-between font-mono text-[0.7rem] uppercase tracking-[0.2em] text-apagado">
+        <div className="container-site flex items-end justify-between font-mono text-xs uppercase tracking-[0.12em] text-apagado">
           <span className="inline-flex items-center gap-3">
             <ArrowDown className="h-4 w-4 animate-bounce text-neon" aria-hidden="true" />
             Role para mergulhar no chip

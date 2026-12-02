@@ -15,7 +15,7 @@ export function TextoAceso({ texto, className }: { texto: string; className?: st
         const divisao = SplitText.create(el, { type: "words" });
         gsap.fromTo(
           divisao.words,
-          { opacity: 0.14, color: "#9fb0c8" },
+          { opacity: 0.55, color: "#9fb0c8" },
           {
             opacity: 1,
             color: "#e6edf7",

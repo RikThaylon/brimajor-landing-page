@@ -27,7 +27,7 @@ export function Cortina() {
   return (
     <div ref={painel} data-cortina aria-hidden="true" className="invisible pointer-events-none fixed inset-0 z-[85] flex flex-col items-center justify-center gap-4 bg-fundo">
       <Image src="/marca/brimajor-icone.png" alt="" width={56} height={62} />
-      <span className="font-mono text-xs uppercase tracking-[0.35em] text-suave">
+      <span className="font-mono text-xs uppercase tracking-[0.12em] text-suave">
         {navegacao.find((item) => item.href === rota)?.rotulo ?? "Brimajor"}
       </span>
     </div>

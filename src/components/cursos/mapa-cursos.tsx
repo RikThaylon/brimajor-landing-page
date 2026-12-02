@@ -148,7 +148,7 @@ function MapaHorizontal({ layout, abrir }: { layout: MapaLayout; abrir: (c: Curs
         <circle cx={layout.hub.x} cy={layout.hub.y} r={20} fill="#02050c" stroke="#e6edf7" strokeWidth={4} />
         <circle cx={layout.hub.x} cy={layout.hub.y} r={7} fill="#e6edf7" />
       </svg>
-      <p data-rotulo-mapa className="absolute -translate-y-1/2 whitespace-nowrap font-mono text-[0.7rem] uppercase tracking-[0.15em] text-texto" style={{ left: pct(Math.max(12, layout.hub.x - 104), layout.largura), top: pct(layout.hub.y, layout.altura) }}>
+      <p data-rotulo-mapa className="absolute -translate-y-1/2 whitespace-nowrap font-mono text-xs uppercase tracking-[0.12em] text-texto" style={{ left: pct(Math.max(12, layout.hub.x - 104), layout.largura), top: pct(layout.hub.y, layout.altura) }}>
         Comece aqui
       </p>
       {layout.rotulosTrilha.map((r) => (
@@ -165,7 +165,7 @@ function MapaHorizontal({ layout, abrir }: { layout: MapaLayout; abrir: (c: Curs
           className="h-0 w-0 focus-visible:outline-offset-[14px]"
           style={{ left: pct(e.x, layout.largura), top: pct(e.y, layout.altura) }}
           rotulo={
-            <span data-rotulo-mapa className="absolute left-0 top-5 w-[6.75rem] -translate-x-1/2 text-center text-[0.72rem] font-medium leading-[1.3] text-texto transition-colors group-hover:text-white">
+            <span data-rotulo-mapa className="absolute left-0 top-5 w-[8rem] -translate-x-1/2 text-center text-xs font-medium leading-snug text-texto transition-colors group-hover:text-white">
               {e.curso.titulo}
             </span>
           }
@@ -189,7 +189,7 @@ function MapaVertical({ layout, abrir }: { layout: MapaLayout; abrir: (c: Curso)
         <circle cx={layout.hub.x} cy={layout.hub.y} r={14} fill="#02050c" stroke="#e6edf7" strokeWidth={3} />
         <circle cx={layout.hub.x} cy={layout.hub.y} r={5} fill="#e6edf7" />
       </svg>
-      <p data-rotulo-mapa className="absolute -translate-y-1/2 font-mono text-xs uppercase tracking-[0.15em]" style={{ left: layout.hub.x + 26, top: layout.hub.y }}>
+      <p data-rotulo-mapa className="absolute -translate-y-1/2 font-mono text-xs uppercase tracking-[0.12em]" style={{ left: layout.hub.x + 26, top: layout.hub.y }}>
         Comece aqui
       </p>
       {layout.rotulosTrilha.map((r) => (
@@ -208,7 +208,7 @@ function MapaVertical({ layout, abrir }: { layout: MapaLayout; abrir: (c: Curso)
           rotulo={
             <span data-rotulo-mapa className="ml-8 block py-1">
               <span className="block font-medium leading-snug">{e.curso.titulo}</span>
-              <span className="mt-0.5 block font-mono text-[0.7rem] uppercase tracking-[0.12em] text-apagado">{ROTULO_NIVEL[e.curso.nivel]} · {ROTULO_STATUS[e.curso.status]}</span>
+              <span className="mt-0.5 block font-mono text-xs uppercase tracking-[0.12em] text-apagado">{ROTULO_NIVEL[e.curso.nivel]} · {ROTULO_STATUS[e.curso.status]}</span>
             </span>
           }
         />
@@ -222,16 +222,16 @@ function ListaCursos({ catalogo, porTrilha, abrir }: { catalogo: Catalogo; porTr
   const [nivel, setNivel] = useState<Nivel | null>(null);
   const resultado = filtrarCursos(catalogo.cursos, { trilha, nivel });
   const chip = (ativo: boolean) =>
-    `rounded-full border px-4 py-2.5 text-sm transition-colors ${ativo ? "border-neon bg-neon/15 text-white" : "border-linha-forte text-suave hover:border-neon/60 hover:text-white"}`;
+    `min-h-11 rounded-full border px-4 py-2.5 text-sm transition-colors ${ativo ? "border-neon bg-neon/15 text-white" : "border-linha-forte text-suave hover:border-neon/60 hover:text-white"}`;
 
   return (
     <section aria-labelledby="titulo-lista" className="mt-24">
       <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
         <div>
-          <h2 id="titulo-lista" className="font-display text-3xl font-semibold tracking-tight md:text-4xl">Todos os cursos</h2>
+          <h2 id="titulo-lista" className="font-display text-3xl font-semibold tracking-tight">Todos os cursos</h2>
           <p className="mt-2 text-suave">Filtre por trilha e nível. Toque num curso para ver os detalhes.</p>
         </div>
-        <p className="font-mono text-xs uppercase tracking-[0.15em] text-apagado" aria-live="polite">
+        <p className="font-mono text-xs uppercase tracking-[0.12em] text-apagado" aria-live="polite">
           {resultado.length} de {catalogo.cursos.length} cursos
         </p>
       </div>
@@ -269,10 +269,10 @@ function ListaCursos({ catalogo, porTrilha, abrir }: { catalogo: Catalogo; porTr
               <li key={curso.id} className="cartao flex flex-col overflow-clip">
                 <span className="h-1 w-full" style={{ background: t?.cor }} aria-hidden="true" />
                 <div className="flex flex-1 flex-col p-6">
-                  <p className="font-mono text-[0.7rem] uppercase tracking-[0.15em]" style={{ color: t?.cor }}>{t?.nome}</p>
+                  <p className="font-mono text-xs uppercase tracking-[0.12em]" style={{ color: t?.cor }}>{t?.nome}</p>
                   <h3 className="mt-3 font-display text-xl font-semibold leading-snug tracking-tight">{curso.titulo}</h3>
-                  <p className="mt-3 flex-1 text-sm leading-relaxed text-suave">{curso.resumo}</p>
-                  <p className="mt-5 flex flex-wrap gap-2 text-xs">
+                  <p className="mt-3 flex-1 text-base leading-relaxed text-suave">{curso.resumo}</p>
+                  <p className="mt-5 flex flex-wrap gap-2 text-sm">
                     <span className="rounded-full border border-linha-forte px-3 py-1">{ROTULO_NIVEL[curso.nivel]}</span>
                     <span className="rounded-full bg-neon/10 px-3 py-1 text-neon">{ROTULO_STATUS[curso.status]}</span>
                   </p>

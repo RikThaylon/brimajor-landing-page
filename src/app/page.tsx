@@ -30,7 +30,7 @@ export default async function Inicio() {
         <div className="container-site grid gap-14 lg:grid-cols-[1.1fr_1fr]">
           <div>
             <h2 className="rotulo-secao"><span className="pad" />07 — Contato</h2>
-            <TituloRevelado id="titulo-contato" className="mt-6 font-display text-[clamp(2.4rem,6vw,5rem)] font-semibold leading-[0.98] tracking-tight">
+            <TituloRevelado id="titulo-contato" className="mt-6 font-display text-4xl font-semibold tracking-tight">
               Vamos tirar sua ideia do papel?
             </TituloRevelado>
             <p className="mt-6 max-w-md leading-relaxed text-suave">
