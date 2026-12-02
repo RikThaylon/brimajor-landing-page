@@ -41,13 +41,13 @@ export function PainelCurso({ curso, trilha, aoFechar }: { curso: Curso; trilha?
         <div className="h-1.5 w-full" style={{ background: cor, boxShadow: `0 0 24px ${cor}` }} />
         <div className="space-y-7 p-7 md:p-9">
           <div className="flex items-start justify-between gap-4">
-            <p data-anima className="font-mono text-xs uppercase tracking-[0.18em]" style={{ color: cor }}>{trilha?.nome}</p>
+            <p data-anima className="font-mono text-xs uppercase tracking-[0.12em]" style={{ color: cor }}>{trilha?.nome}</p>
             <button type="button" onClick={aoFechar} className="-mr-2 -mt-2 inline-flex h-11 items-center gap-1.5 rounded-full border border-linha-forte px-4 text-sm">
               <X className="h-4 w-4" aria-hidden="true" /> Fechar
             </button>
           </div>
           <div data-anima>
-            <span className={`inline-block rounded-full px-3 py-1 font-mono text-[0.7rem] uppercase tracking-[0.15em] ${aberto ? "bg-whatsapp/15 text-whatsapp" : "bg-neon/10 text-neon"}`}>
+            <span className={`inline-block rounded-full px-3 py-1 font-mono text-xs uppercase tracking-[0.12em] ${aberto ? "bg-whatsapp/15 text-whatsapp" : "bg-neon/10 text-neon"}`}>
               {ROTULO_STATUS[curso.status]}
             </span>
             <h2 id="titulo-painel-curso" className="mt-4 font-display text-3xl font-semibold leading-tight tracking-tight">{curso.titulo}</h2>
@@ -60,11 +60,11 @@ export function PainelCurso({ curso, trilha, aoFechar }: { curso: Curso; trilha?
           </dl>
           {curso.topicos.length > 0 && (
             <div data-anima>
-              <h3 className="font-mono text-xs uppercase tracking-[0.18em] text-apagado">O que você vai ver</h3>
+              <h3 className="font-mono text-xs uppercase tracking-[0.12em] text-apagado">O que você vai ver</h3>
               <ul className="mt-4 space-y-2.5">
                 {curso.topicos.map((t) => (
-                  <li key={t} className="flex gap-3 text-sm leading-relaxed">
-                    <span className="mt-1.5 h-2 w-2 flex-none rounded-full" style={{ background: cor }} />
+                  <li key={t} className="flex gap-3 text-base leading-relaxed">
+                    <span className="mt-2.5 h-2 w-2 flex-none rounded-full" style={{ background: cor }} />
                     {t}
                   </li>
                 ))}
@@ -78,7 +78,7 @@ export function PainelCurso({ curso, trilha, aoFechar }: { curso: Curso; trilha?
                   <GraduationCap className="h-5 w-5" aria-hidden="true" /> Ver matrícula na Academy
                   <span className="sr-only"> de {curso.titulo}</span>
                 </a>
-                <p className="text-center text-xs leading-relaxed text-apagado">
+                <p className="text-center text-sm leading-relaxed text-apagado">
                   Inclui apostila, apresentação, acesso permanente e três meses de mentoria.
                 </p>
               </>
@@ -87,7 +87,7 @@ export function PainelCurso({ curso, trilha, aoFechar }: { curso: Curso; trilha?
                 <a href={linkWhatsApp(mensagemCurso(curso, trilha))} target="_blank" rel="noopener noreferrer" className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-whatsapp px-6 py-4 font-semibold text-black transition-transform hover:-translate-y-0.5">
                   <IconeWhatsApp className="h-5 w-5" /> {rotuloAcaoCurso(curso)}
                 </a>
-                <p className="text-center text-xs leading-relaxed text-apagado">
+                <p className="text-center text-sm leading-relaxed text-apagado">
                   Fale com a equipe para receber informações sobre abertura e formato.
                 </p>
               </>

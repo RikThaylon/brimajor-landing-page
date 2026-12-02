@@ -24,7 +24,7 @@ export function Foto({ nome, className, sizes = "(max-width: 768px) 100vw, 50vw"
       ) : (
         <ArteFoto nome={nome} />
       )}
-      <figcaption className="absolute bottom-3 left-3 rounded-full border border-white/10 bg-fundo/70 px-3 py-1.5 font-mono text-[0.7rem] uppercase tracking-[0.15em] text-suave backdrop-blur">
+      <figcaption className="absolute bottom-3 left-3 rounded-full border border-white/10 bg-fundo/70 px-3 py-1.5 font-mono text-xs uppercase tracking-[0.12em] text-suave backdrop-blur">
         {espaco.legenda}
       </figcaption>
     </figure>

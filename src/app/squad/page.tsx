@@ -18,7 +18,7 @@ export default function PaginaSquad() {
       <div className="container-site grid items-start gap-12 lg:grid-cols-[1.15fr_1fr] lg:gap-20">
         <div>
           <p className="rotulo-secao"><span className="pad" />Serviço para equipes</p>
-          <h1 id="titulo-squad" className="mt-6 font-display text-[clamp(2.6rem,6.6vw,5.8rem)] font-semibold leading-[0.95] tracking-[-0.03em]">
+          <h1 id="titulo-squad" className="mt-6 font-display text-display font-semibold tracking-tight">
             Squads de IA <span className="text-neon">sob medida</span>
           </h1>
           <p className="mt-7 max-w-xl text-lg leading-relaxed text-suave">

@@ -77,8 +77,8 @@ export function VideoImobiliario() {
           </a>
         </div>
         <details className="mt-1">
-          <summary className="w-fit cursor-pointer py-2 font-medium text-neon">Ler a transcrição do vídeo</summary>
-          <p className="mt-2">Já imaginou apresentar um imóvel antes mesmo de ele ficar pronto? A Brimajor transforma sua planta em uma visualização em três dimensões, ajudando seu cliente a entender cada ambiente. Para imobiliárias, corretores e construtoras. Envie sua planta e peça um orçamento.</p>
+          <summary className="w-fit cursor-pointer py-3 font-medium text-neon">Ler a transcrição do vídeo</summary>
+          <p className="mt-2 max-w-leitura text-base">Já imaginou apresentar um imóvel antes mesmo de ele ficar pronto? A Brimajor transforma sua planta em uma visualização em três dimensões, ajudando seu cliente a entender cada ambiente. Para imobiliárias, corretores e construtoras. Envie sua planta e peça um orçamento.</p>
         </details>
       </figcaption>
     </figure>

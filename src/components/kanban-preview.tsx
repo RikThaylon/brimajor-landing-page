@@ -72,6 +72,8 @@ export function KanbanPreview({ activeModuleId }: KanbanPreviewProps) {
       ref={boardRef}
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
+      role="img"
+      aria-label="Ilustração do quadro Kanban Estoque: itens de exemplo nas faixas verde (seguro), amarela (atenção) e vermelha (crítico)."
       className="w-full max-w-lg mx-auto transition-all duration-500"
       style={{ perspective: "900px" }}
     >

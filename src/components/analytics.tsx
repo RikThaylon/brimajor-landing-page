@@ -120,7 +120,7 @@ export function Analytics({ ga, pixel, linkerDomains }: AnalyticsProps) {
 /** Link do rodapé para rever a escolha de cookies. */
 export function ConsentPreferencesLink() {
   return (
-    <button type="button" className="text-left hover:text-white" onClick={() => window.dispatchEvent(new Event(OPEN_CONSENT_EVENT))}>
+    <button type="button" className="inline-flex min-h-11 items-center text-left hover:text-white" onClick={() => window.dispatchEvent(new Event(OPEN_CONSENT_EVENT))}>
       Preferências de cookies
     </button>
   );

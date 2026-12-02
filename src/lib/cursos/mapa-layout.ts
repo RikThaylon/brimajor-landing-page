@@ -43,7 +43,8 @@ export interface MapaLayout {
 // O desenho horizontal cabe no conteúdo útil de um desktop de 1280 px sem achatar a altura.
 // Cada estação conserva 120 px de largura e cada trilha, 152 px de altura para os rótulos.
 export const MEDIDAS_HORIZONTAL = { hubX: 120, curva: 100, slot: 120, vaoNivel: 32, linha: 152, topo: 112, margem: 40 } as const;
-export const MEDIDAS_VERTICAL = { troncoX: 22, linhaX: 54, topo: 28, cabecalho: 84, passo: 76, vaoTrilha: 40 } as const;
+// cabecalho e passo comportam, em 320 px, nome em 2 linhas + nível/situação em 2 linhas (13 px): rótulo de até 92 px.
+export const MEDIDAS_VERTICAL = { troncoX: 22, linhaX: 54, topo: 28, cabecalho: 104, passo: 96, vaoTrilha: 40 } as const;
 
 const r = (n: number) => Math.round(n * 10) / 10;
 

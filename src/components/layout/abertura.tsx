@@ -55,7 +55,7 @@ export function Abertura() {
             </span>
           ))}
         </p>
-        <p data-lema className="font-mono text-[0.7rem] uppercase text-suave sm:text-xs">Sistemas embarcados &amp; IA</p>
+        <p data-lema className="font-mono text-xs uppercase text-suave">Sistemas embarcados &amp; IA</p>
       </div>
 
       <div data-rodape className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-5 font-mono text-xs text-apagado sm:p-8">
