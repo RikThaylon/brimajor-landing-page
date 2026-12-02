@@ -3,6 +3,7 @@
 import { ArrowDown } from "lucide-react";
 import { useRef, type RefObject } from "react";
 import { Revelar } from "@/components/animacao/revelar";
+import { AvisoOferta } from "@/components/home/aviso-oferta";
 import { TituloRevelado } from "@/components/animacao/titulo-revelado";
 import { Cena3D } from "@/components/tres/cena-3d";
 import { IconeWhatsApp } from "@/components/ui/icone";
@@ -36,6 +37,7 @@ export function Hero() {
 
       <div className="container-site relative z-10 flex h-full flex-col justify-end pb-20 lg:justify-center lg:pb-0 lg:pt-16">
         <div data-hero-texto className="max-w-3xl">
+          <AvisoOferta />
           <p className="rotulo-secao mb-6"><span className="pad" />{hero.sobretitulo}</p>
           <TituloRevelado como="h1" id="titulo-hero" imediato className="font-display text-[clamp(2.6rem,7vw,6.2rem)] font-semibold leading-[0.95] tracking-[-0.035em]">
             {hero.titulo[0]} {hero.titulo[1]} <span className="text-neon">{hero.titulo[2]}</span>
