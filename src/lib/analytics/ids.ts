@@ -18,9 +18,12 @@ export function analyticsOrigins(ids: AnalyticsIds) {
   const connect: string[] = [];
   const img: string[] = [];
   if (ids.ga) {
-    script.push("https://www.googletagmanager.com");
-    connect.push("https://www.google-analytics.com", "https://*.google-analytics.com", "https://*.analytics.google.com", "https://www.googletagmanager.com");
-    img.push("https://www.google-analytics.com", "https://*.google-analytics.com", "https://www.googletagmanager.com");
+    // Hosts do GA4 e, com o Google Ads vinculado, do DoubleClick e do google.com (guia de CSP do Google).
+    const google = ["https://*.google-analytics.com", "https://analytics.google.com", "https://*.analytics.google.com",
+      "https://*.googletagmanager.com", "https://*.g.doubleclick.net", "https://www.google.com", "https://www.google.com.br"];
+    script.push("https://*.googletagmanager.com");
+    connect.push(...google);
+    img.push(...google);
   }
   if (ids.pixel) {
     script.push("https://connect.facebook.net");
